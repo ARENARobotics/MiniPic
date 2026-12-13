@@ -17,7 +17,7 @@ Back Panel,JLC,https://jlcpcb.com/,Use KiCAD project, 1
 Front Panel,JLC,https://jlcpcb.com/,Use KiCAD project, 1
 Power Switch,Digikey,https://www.digikey.com/en/products/detail/e-switch/RA11131121/2720267,,1
 Rubber Feet,Digikey,https://www.digikey.com/en/products/detail/keystone-electronics/720/61956,,8
-Screws,JLC,https://www.amazon.com/Phillips-Tapping-Screws-Stainless-Steel/dp/B0825N1L3Z/,,39
+Screws (3mm OD x 8mm Length),JLC,https://www.amazon.com/Phillips-Tapping-Screws-Stainless-Steel/dp/B0825N1L3Z/,,39
 Vibration dampaning,JLC,https://jlcmc.com/product/s/H02/HJDQ/cushioning-strip?k=HJDQ-P43-T3-B30-L1000&productModelNumber=HJDQ-P43-T3-B30-L1000,,1
 Electrical Components,Digikey,Custom,Can be found in KiCAD files,1
 Spring,JLC,https://jlcmc.com/product/s/A04/ATJS/compression-springs-outer-diameter-reference-l%C3%97(35~40)?k=ATJS-D4-L15&productModelNumber=ATJS-D4-L15,,1
