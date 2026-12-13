@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -466,7 +466,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -649,16 +649,19 @@
         "uuid": "51898a38-834b-4325-90bc-9957ecb8d217"
       }
     ],
-    "used_designators": "R1-2,R5,J1,LED1-3,#PWR1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "51898a38-834b-4325-90bc-9957ecb8d217",
-      "Vaccum Tweezers_LED_holder"
+      "Vacuum Tweezers_LED_holder"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "AUTHOR": "ARENA Robotics",
+    "SUBJECT": "MiniPic LED Board v1.0 Schematic"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

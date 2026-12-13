@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -655,10 +655,13 @@
   "sheets": [
     [
       "89cb177d-7b04-4c3b-93ac-1283ebbd4936",
-      "Root"
+      "Vacuum Tweezers_foot_pedal"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "AUTHOR": "ARENA Robotics",
+    "SUBJECT": "MiniPic Foot Pedal Board v1.0 Schematic"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

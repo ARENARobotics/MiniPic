@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -667,10 +667,13 @@
   "sheets": [
     [
       "d49ad057-6e44-45f5-954b-b5cca97b9f57",
-      "Vaccum Tweezers"
+      "Vacuum Tweezers"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "AUTHOR": "ARENA Robotics",
+    "SUBJECT": "MiniPic Main Board v1.0 Schematic"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

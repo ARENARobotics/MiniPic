@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "89cb177d-7b04-4c3b-93ac-1283ebbd4936")
 	(paper "A4")
+	(title_block
+		(title "MiniPic Foot Pedal Board")
+		(date "2026-12-12")
+		(rev "v1.0")
+		(company "ARENA Robotics")
+		(comment 1 "CERN-OHL-S v2")
+	)
 	(lib_symbols
 		(symbol "SamacSys_Parts:SJ-3523-SMT-TR"
 			(exclude_from_sim no)
@@ -385,12 +392,12 @@
 		)
 	)
 	(no_connect
-		(at 121.92 86.36)
+		(at 176.53 97.79)
 		(uuid "d2674299-3f2d-4803-bc97-806ba54a68f8")
 	)
 	(wire
 		(pts
-			(xy 87.63 86.36) (xy 91.44 86.36)
+			(xy 142.24 97.79) (xy 146.05 97.79)
 		)
 		(stroke
 			(width 0)
@@ -400,7 +407,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 86.36) (xy 73.66 91.44)
+			(xy 128.27 97.79) (xy 128.27 102.87)
 		)
 		(stroke
 			(width 0)
@@ -410,7 +417,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 91.44) (xy 91.44 91.44)
+			(xy 128.27 102.87) (xy 146.05 102.87)
 		)
 		(stroke
 			(width 0)
@@ -420,7 +427,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 86.36) (xy 77.47 86.36)
+			(xy 128.27 97.79) (xy 132.08 97.79)
 		)
 		(stroke
 			(width 0)
@@ -430,7 +437,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 82.55 86.36 0)
+		(at 137.16 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -440,7 +447,7 @@
 		(dnp no)
 		(uuid "8ffcd4c9-38a6-4f10-8455-2b20c0849dcd")
 		(property "Reference" "SW1"
-			(at 82.55 77.978 0)
+			(at 137.16 89.408 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -450,7 +457,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 82.55 81.28 0)
+			(at 137.16 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -460,7 +467,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX"
-			(at 82.55 81.28 0)
+			(at 137.16 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -471,7 +478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 81.28 0)
+			(at 137.16 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -482,7 +489,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 82.55 86.36 0)
+			(at 137.16 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -499,7 +506,7 @@
 			(uuid "7bb1a6e6-c576-4fe5-8e7b-ebeeac36795a")
 		)
 		(instances
-			(project "Vaccum Tweezers_foot_pedal"
+			(project "Vacuum Tweezers_foot_pedal"
 				(path "/89cb177d-7b04-4c3b-93ac-1283ebbd4936"
 					(reference "SW1")
 					(unit 1)
@@ -509,7 +516,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:SJ-3523-SMT-TR")
-		(at 91.44 86.36 0)
+		(at 146.05 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -519,7 +526,7 @@
 		(dnp no)
 		(uuid "e19d64b7-76bf-4382-a81b-582706c1ebe2")
 		(property "Reference" "J7"
-			(at 108.204 77.978 0)
+			(at 162.814 89.408 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -529,7 +536,7 @@
 			)
 		)
 		(property "Value" "SJ-3523-SMT-TR"
-			(at 108.204 81.28 0)
+			(at 162.814 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -539,7 +546,7 @@
 			)
 		)
 		(property "Footprint" "SJ3523SMTTR"
-			(at 118.11 181.28 0)
+			(at 172.72 192.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -551,7 +558,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/SJ-3523-SMT-TR.pdf"
-			(at 118.11 281.28 0)
+			(at 172.72 292.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -563,7 +570,7 @@
 			)
 		)
 		(property "Description" "SJ-3523-SMT-TR - 3.5 mm, Stereo, Right Angle, Surface Mount (SMT), 3 Conductors, 0 Internal Switches, Audio Jack Connector"
-			(at 91.44 86.36 0)
+			(at 146.05 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -574,7 +581,7 @@
 			)
 		)
 		(property "Height" "5.2"
-			(at 118.11 481.28 0)
+			(at 172.72 492.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -586,7 +593,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 118.11 581.28 0)
+			(at 172.72 592.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -598,7 +605,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SJ-3523-SMT-TR"
-			(at 118.11 681.28 0)
+			(at 172.72 692.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -610,7 +617,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-SJ-3523-SMT-TR"
-			(at 118.11 781.28 0)
+			(at 172.72 792.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -622,7 +629,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/SJ-3523-SMT-TR?qs=WyjlAZoYn51zOHzJ3r4ZRA%3D%3D"
-			(at 118.11 881.28 0)
+			(at 172.72 892.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -634,7 +641,7 @@
 			)
 		)
 		(property "Arrow Part Number" "SJ-3523-SMT-TR"
-			(at 118.11 981.28 0)
+			(at 172.72 992.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -646,7 +653,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/sj-3523-smt-tr/cui-devices?utm_currency=USD&region=europe"
-			(at 118.11 1081.28 0)
+			(at 172.72 1092.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -667,7 +674,7 @@
 			(uuid "0af34220-1d0b-4429-bf99-697a3cdf49c7")
 		)
 		(instances
-			(project "Vaccum Tweezers_foot_pedal"
+			(project "Vacuum Tweezers_foot_pedal"
 				(path "/89cb177d-7b04-4c3b-93ac-1283ebbd4936"
 					(reference "J7")
 					(unit 1)

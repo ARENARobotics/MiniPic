@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "51898a38-834b-4325-90bc-9957ecb8d217")
 	(paper "A4")
+	(title_block
+		(title "MiniPic LED Board")
+		(date "2026-12-12")
+		(rev "v1.0")
+		(company "ARENA Robotics")
+		(comment 1 "CERN-OHL-S v2")
+	)
 	(lib_symbols
 		(symbol "Device:R"
 			(pin_numbers
@@ -1050,20 +1057,20 @@
 		)
 	)
 	(junction
-		(at 128.27 90.17)
+		(at 129.54 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55db96f8-f25d-437e-83d5-5576875ea3ac")
 	)
 	(junction
-		(at 151.13 90.17)
+		(at 152.4 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9c455f8-5f3b-49f1-816e-5235d18e118c")
 	)
 	(wire
 		(pts
-			(xy 151.13 90.17) (xy 128.27 90.17)
+			(xy 152.4 111.76) (xy 129.54 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1073,7 +1080,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 68.58) (xy 123.19 68.58)
+			(xy 129.54 90.17) (xy 124.46 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1083,7 +1090,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 90.17) (xy 128.27 90.17)
+			(xy 124.46 111.76) (xy 129.54 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1093,7 +1100,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 71.12) (xy 158.75 85.09)
+			(xy 160.02 92.71) (xy 160.02 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1103,7 +1110,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 68.58) (xy 148.59 68.58)
+			(xy 144.78 90.17) (xy 149.86 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1113,7 +1120,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 68.58) (xy 166.37 68.58)
+			(xy 157.48 90.17) (xy 167.64 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1123,7 +1130,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 73.66) (xy 161.29 73.66)
+			(xy 167.64 95.25) (xy 162.56 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1133,7 +1140,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 90.17) (xy 151.13 90.17)
+			(xy 162.56 111.76) (xy 152.4 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1143,7 +1150,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 73.66) (xy 161.29 90.17)
+			(xy 162.56 95.25) (xy 162.56 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1153,7 +1160,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 85.09) (xy 148.59 85.09)
+			(xy 144.78 106.68) (xy 149.86 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1163,7 +1170,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 71.12) (xy 158.75 71.12)
+			(xy 167.64 92.71) (xy 160.02 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1173,7 +1180,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 90.17) (xy 128.27 85.09)
+			(xy 129.54 111.76) (xy 129.54 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1183,7 +1190,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 68.58) (xy 123.19 90.17)
+			(xy 124.46 90.17) (xy 124.46 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1193,7 +1200,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 85.09) (xy 156.21 85.09)
+			(xy 160.02 106.68) (xy 157.48 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1203,7 +1210,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:S3B-PH-K-S")
-		(at 166.37 68.58 0)
+		(at 167.64 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1214,7 +1221,7 @@
 		(fields_autoplaced yes)
 		(uuid "252d9573-4501-42bf-9516-3401bd972066")
 		(property "Reference" "J8"
-			(at 182.88 69.8499 0)
+			(at 184.15 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1225,7 +1232,7 @@
 			)
 		)
 		(property "Value" "S3B-PH-K-S"
-			(at 182.88 72.3899 0)
+			(at 184.15 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1236,7 +1243,7 @@
 			)
 		)
 		(property "Footprint" "SamacSys_Parts:S3BPHKS"
-			(at 182.88 163.5 0)
+			(at 184.15 185.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1248,7 +1255,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
-			(at 182.88 263.5 0)
+			(at 184.15 285.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1260,7 +1267,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.079\" (2.00mm)"
-			(at 166.37 68.58 0)
+			(at 167.64 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1271,7 +1278,7 @@
 			)
 		)
 		(property "Height" "4.8"
-			(at 182.88 463.5 0)
+			(at 184.15 485.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1283,7 +1290,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "JST (JAPAN SOLDERLESS TERMINALS)"
-			(at 182.88 563.5 0)
+			(at 184.15 585.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1302,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "S3B-PH-K-S"
-			(at 182.88 663.5 0)
+			(at 184.15 685.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1307,7 +1314,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 182.88 763.5 0)
+			(at 184.15 785.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1319,7 +1326,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 182.88 863.5 0)
+			(at 184.15 885.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1331,7 +1338,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 182.88 963.5 0)
+			(at 184.15 985.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1343,7 +1350,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 182.88 1063.5 0)
+			(at 184.15 1085.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1364,7 +1371,7 @@
 			(uuid "4f8caab0-7721-44b4-8161-adee5442f556")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "J8")
 					(unit 1)
@@ -1374,7 +1381,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 85.09 90)
+		(at 153.67 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1384,7 +1391,7 @@
 		(dnp no)
 		(uuid "3eff46d1-1965-4dad-bbdb-d23f1c969826")
 		(property "Reference" "R7"
-			(at 152.4 82.804 90)
+			(at 153.67 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1394,7 +1401,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 152.4 85.09 90)
+			(at 153.67 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1404,7 +1411,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 152.4 86.868 90)
+			(at 153.67 108.458 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1415,7 +1422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 85.09 0)
+			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1426,7 +1433,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 85.09 0)
+			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1443,7 +1450,7 @@
 			(uuid "f51cbbb6-ca7a-4aaf-ba9f-97fa76970aff")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "R7")
 					(unit 1)
@@ -1453,7 +1460,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:150080BS75000")
-		(at 128.27 85.09 0)
+		(at 129.54 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1463,7 +1470,7 @@
 		(dnp no)
 		(uuid "6489f354-b161-46f4-95a7-8219dae48696")
 		(property "Reference" "LED2"
-			(at 135.89 76.708 0)
+			(at 137.16 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1473,7 +1480,7 @@
 			)
 		)
 		(property "Value" "150080BS75000-blue"
-			(at 135.636 78.74 0)
+			(at 136.906 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1483,7 +1490,7 @@
 			)
 		)
 		(property "Footprint" "LEDC2012X70N"
-			(at 140.97 178.74 0)
+			(at 142.24 200.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1495,7 +1502,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/150080BS75000.pdf"
-			(at 140.97 278.74 0)
+			(at 142.24 300.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1507,7 +1514,7 @@
 			)
 		)
 		(property "Description" "WL-SMCW SMT Mono-Color Chip LED Waterclear 0805, Blue Typ.(@20mA): 470nm, 145mcd, 3.2V, 140 InGaN"
-			(at 128.27 85.09 0)
+			(at 129.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1518,7 +1525,7 @@
 			)
 		)
 		(property "Height" "0.7"
-			(at 140.97 478.74 0)
+			(at 142.24 500.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1530,7 +1537,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at 140.97 578.74 0)
+			(at 142.24 600.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1542,7 +1549,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "150080BS75000"
-			(at 140.97 678.74 0)
+			(at 142.24 700.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1554,7 +1561,7 @@
 			)
 		)
 		(property "Mouser Part Number" "710-150080BS75000"
-			(at 140.97 778.74 0)
+			(at 142.24 800.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1566,7 +1573,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/150080BS75000?qs=2kOmHSv6VfT2tBo3UPVqAQ%3D%3D"
-			(at 140.97 878.74 0)
+			(at 142.24 900.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1578,7 +1585,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 140.97 978.74 0)
+			(at 142.24 1000.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1590,7 +1597,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 140.97 1078.74 0)
+			(at 142.24 1100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1615,7 @@
 			(uuid "fdd69af0-b51d-4044-80a8-9b87477ca14c")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "LED2")
 					(unit 1)
@@ -1618,7 +1625,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 68.58 90)
+		(at 153.67 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1628,7 +1635,7 @@
 		(dnp no)
 		(uuid "68b336ec-215e-41eb-88c8-f84e1fac7c82")
 		(property "Reference" "R6"
-			(at 152.4 66.294 90)
+			(at 153.67 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1638,7 +1645,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 152.4 68.58 90)
+			(at 153.67 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1648,7 +1655,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 152.4 70.358 90)
+			(at 153.67 91.948 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1659,7 +1666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 68.58 0)
+			(at 153.67 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +1677,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 68.58 0)
+			(at 153.67 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1687,7 +1694,7 @@
 			(uuid "1bf7a65c-5517-4503-9bb9-7bdc0ec12248")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "R6")
 					(unit 1)
@@ -1697,7 +1704,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 90.17 0)
+		(at 152.4 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1708,7 +1715,7 @@
 		(fields_autoplaced yes)
 		(uuid "77e29fbf-eda6-4449-959a-bd8cc85d4678")
 		(property "Reference" "#PWR01"
-			(at 151.13 96.52 0)
+			(at 152.4 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1719,7 +1726,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 95.25 0)
+			(at 152.4 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1729,7 +1736,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 90.17 0)
+			(at 152.4 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1740,7 +1747,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 90.17 0)
+			(at 152.4 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1751,7 +1758,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 90.17 0)
+			(at 152.4 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1765,7 +1772,7 @@
 			(uuid "dcbf547c-f0ed-440b-a401-eaf1606e791a")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "#PWR01")
 					(unit 1)
@@ -1775,7 +1782,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:150080VS75000")
-		(at 128.27 68.58 0)
+		(at 129.54 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1786,7 +1793,7 @@
 		(fields_autoplaced yes)
 		(uuid "83006593-8f30-4019-b2b5-b83a81d41ad0")
 		(property "Reference" "LED1"
-			(at 135.89 58.42 0)
+			(at 137.16 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1796,7 +1803,7 @@
 			)
 		)
 		(property "Value" "150080VS75000-green"
-			(at 135.89 60.96 0)
+			(at 137.16 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1806,7 +1813,7 @@
 			)
 		)
 		(property "Footprint" "LEDC2012X70N"
-			(at 140.97 162.23 0)
+			(at 142.24 183.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1818,7 +1825,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/150080VS75000.pdf"
-			(at 140.97 262.23 0)
+			(at 142.24 283.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1830,7 +1837,7 @@
 			)
 		)
 		(property "Description" "WL-SMCW SMT Mono-Color Chip LED Waterclear 0805, Bright Green Typ.(@20mA): 570nm, 40mcd, 2.0V, 140 AlInGaP"
-			(at 128.27 68.58 0)
+			(at 129.54 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1841,7 +1848,7 @@
 			)
 		)
 		(property "Height" "0.7"
-			(at 140.97 462.23 0)
+			(at 142.24 483.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1860,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at 140.97 562.23 0)
+			(at 142.24 583.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1865,7 +1872,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "150080VS75000"
-			(at 140.97 662.23 0)
+			(at 142.24 683.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1877,7 +1884,7 @@
 			)
 		)
 		(property "Mouser Part Number" "710-150080VS75000"
-			(at 140.97 762.23 0)
+			(at 142.24 783.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1889,7 +1896,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/150080VS75000?qs=LlUlMxKIyB0tGHJmO6%252B0ug%3D%3D"
-			(at 140.97 862.23 0)
+			(at 142.24 883.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1901,7 +1908,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 140.97 962.23 0)
+			(at 142.24 983.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1913,7 +1920,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 140.97 1062.23 0)
+			(at 142.24 1083.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1931,7 +1938,7 @@
 			(uuid "df73806f-7faf-4722-9d82-eabd716fcf7c")
 		)
 		(instances
-			(project "Vaccum Tweezers_LED_holder"
+			(project "Vacuum Tweezers_LED_holder"
 				(path "/51898a38-834b-4325-90bc-9957ecb8d217"
 					(reference "LED1")
 					(unit 1)
